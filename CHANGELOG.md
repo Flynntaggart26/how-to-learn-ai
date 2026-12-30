@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-30 — source review
+
+- Reviewed selected provider pages and documented the scope of the review.
+- Replaced the primary dataset with a smaller selection of reviewed starting resources.
+- Preserved the earlier resource list as an explicitly unverified archive.
+- Clarified the project scope and preparation guidance.
+
 ## 2026-12-30
 
 - Rewrote the README and learning guide for clearer navigation and flexible pacing.

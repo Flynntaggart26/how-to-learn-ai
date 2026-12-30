@@ -1,6 +1,6 @@
 # How to Learn AI
 
-A practical collection of learning paths, courses, books and tools for exploring artificial intelligence. Start with the concepts you need, choose resources that suit your background, and apply what you learn in small projects.
+A self-study resource for people exploring artificial intelligence. It brings together a learning guide, a small collection of provider resources and prompts for practicing and reflecting on what you learn.
 
 [Learning guide](GU%C4%B0DE.md) · [Resources and sources](SOURCES.md) · [Progress checklist](checklists/learning-ai-checklist.md) · [Resource data](data/learning-ai-resources.json)
 
@@ -35,7 +35,7 @@ The [learning guide](GU%C4%B0DE.md) expands on each stage. The [checklist](check
 | [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) | Language models and the Hugging Face ecosystem | Best approached after building Python and introductory deep learning knowledge. |
 | [Mathematics for Machine Learning](https://mml-book.github.io/) | Mathematical foundations | Use as a reference alongside practical work. |
 
-Course access, certificate prices, prerequisites and links can change. Check the provider before enrolling. The wider [source collection](SOURCES.md) includes older entries that have not all been rechecked.
+These provider pages and preparation notes were reviewed on December 30, 2026. Course access, certificate prices, prerequisites and links can change, so check the provider before enrolling. The [source notes](SOURCES.md) explain the scope of the review and identify the historical archive.
 
 ## What's in the repository
 
@@ -44,13 +44,18 @@ README.md                            Overview and starting points
 GUİDE.md                             Learning paths and practical guidance
 SOURCES.md                           Resource collection and verification notes
 checklists/learning-ai-checklist.md  Optional progress checklist
-data/learning-ai-resources.json      Structured resource collection
+data/learning-ai-resources.json      Reviewed starting resources
+data/archived-learning-ai-resources.json  Earlier, unverified collection
 essays/learning-ai-essay-template.md Reflection prompts for applications
 CHANGELOG.md                         Project history
 LICENSE                              MIT license
 ```
 
 This is a learning resource, so there is nothing to install. Read it directly on GitHub or clone it to keep a local copy.
+
+## Scope of this project
+
+This repository is a learning guide and resource collection. It does not claim to be an accredited course or to demonstrate completed coursework, original AI research or measured learning outcomes. An earlier resource collection remains available as an explicitly unverified archive.
 
 ## Using AI while learning
 

@@ -1,0 +1,317 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-09-02",
+  "categories": {
+    "university_courses": [
+      {
+        "id": "harvard-cs50-ai",
+        "name": "CS50's Introduction to AI with Python",
+        "university": "Harvard University",
+        "description": "One of the most popular free AI courses. Covers search, knowledge, uncertainty, optimization, ML, neural networks, and language through Python projects.",
+        "level": "Beginner-Intermediate",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "CS50x or at least one year of Python experience (provider recommendation)",
+        "url": "https://cs50.harvard.edu/ai/"
+      },
+      {
+        "id": "mit-6-s191",
+        "name": "Introduction to Deep Learning (6.S191)",
+        "university": "MIT",
+        "description": "MIT course materials on deep learning.",
+        "level": "Intermediate",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "Some math and Python",
+        "url": "https://introtodeeplearning.com"
+      },
+      {
+        "id": "stanford-cs229",
+        "name": "CS229 Machine Learning",
+        "university": "Stanford University",
+        "description": "Andrew Ng's classic ML course. Covers supervised learning, unsupervised learning, learning theory, and reinforcement learning.",
+        "level": "Advanced",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "Comfortable with math",
+        "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU"
+      },
+      {
+        "id": "stanford-cs230",
+        "name": "CS230 Deep Learning",
+        "university": "Stanford University",
+        "description": "Deep learning course covering neural networks, CNNs, RNNs, and transformers.",
+        "level": "Advanced",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "CS229 or equivalent",
+        "url": "https://cs230.stanford.edu"
+      },
+      {
+        "id": "ucb-cs188",
+        "name": "CS188 Introduction to AI",
+        "university": "UC Berkeley",
+        "description": "Introduction to AI covering rational agents, search, and probabilistic reasoning.",
+        "level": "Intermediate",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "Some programming experience",
+        "url": "https://inst.eecs.berkeley.edu/~cs188/"
+      }
+    ],
+    "foundational_resources": [
+      {
+        "id": "elements-of-ai",
+        "name": "Elements of AI",
+        "provider": "University of Helsinki",
+        "description": "The cleanest conceptual intro to AI ever made. Used by 1M+ learners.",
+        "level": "Beginner",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "None",
+        "url": "https://www.elementsofai.com"
+      },
+      {
+        "id": "kaggle-learn",
+        "name": "Kaggle Learn",
+        "provider": "Kaggle",
+        "description": "Bite‑size, hands‑on micro‑courses: Python, pandas, intro ML. Runs in browser, no setup.",
+        "level": "Beginner",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "None",
+        "url": "https://www.kaggle.com/learn"
+      },
+      {
+        "id": "google-ml-crash",
+        "name": "Google Machine Learning Crash Course",
+        "provider": "Google",
+        "description": "Fast, practical, recently refreshed with modern content.",
+        "level": "Beginner-Intermediate",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "Basic Python",
+        "url": "https://developers.google.com/machine-learning/crash-course"
+      },
+      {
+        "id": "mml-book",
+        "name": "Mathematics for Machine Learning",
+        "provider": "Deisenroth, Faisal, Ong",
+        "description": "The one math book written specifically for ML learners. Free PDF.",
+        "level": "Beginner-Intermediate",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "High school math",
+        "url": "https://mml-book.github.io"
+      },
+      {
+        "id": "google-ai-essentials",
+        "name": "Google AI Essentials",
+        "provider": "Google (Coursera)",
+        "description": "Beginner‑friendly course on Coursera.",
+        "level": "Beginner",
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "None",
+        "url": "https://www.coursera.org/learn/google-ai-essentials"
+      }
+    ],
+    "roadmaps": [
+      {
+        "id": "scaler-ai-roadmap",
+        "name": "How to Start AI Learning",
+        "provider": "Scaler",
+        "description": "Beginner‑friendly roadmap covering Python, mathematics, data, ML, projects.",
+        "url": "https://www.scaler.com/school-of-technology/guide/how-to-start-ai-learning"
+      },
+      {
+        "id": "emeritus-ai-roadmap",
+        "name": "How to Learn AI From Scratch",
+        "provider": "Emeritus",
+        "description": "No‑code friendly guide with step‑by‑step approach.",
+        "url": "https://emeritus.org/in/learn/how-to-learn-ai-from-scratch/"
+      },
+      {
+        "id": "assemblyai-ml-roadmap",
+        "name": "ML Roadmap 2026",
+        "provider": "AssemblyAI",
+        "description": "Eight‑step roadmap — math, Python, core ML, transformers, fine‑tuning, RAG, agents, evaluation.",
+        "url": "https://www.assemblyai.com/blog/how-to-learn-machine-learning"
+      },
+      {
+        "id": "scrimba-ai-roadmap",
+        "name": "AI Engineer Roadmap 2026",
+        "provider": "Scrimba",
+        "description": "Developer‑focused roadmap for becoming an AI engineer.",
+        "url": "https://scrimba.com/articles/ai-engineer-roadmap-2026/"
+      },
+      {
+        "id": "kdnuggets-ai-roadmap",
+        "name": "AI Engineer Self‑Study Roadmap",
+        "provider": "KDnuggets",
+        "description": "Step‑by‑step breakdown of skills, tools, and projects.",
+        "url": "https://www.kdnuggets.com/2026/02/become-ai-engineer-2026-self-study-roadmap.html"
+      }
+    ],
+    "books": [
+      {
+        "id": "aima",
+        "name": "Artificial Intelligence: A Modern Approach",
+        "author": "Stuart Russell, Peter Norvig",
+        "description": "The definitive AI textbook.",
+        "level": "All levels",
+        "url": "https://aima.cs.berkeley.edu"
+      },
+      {
+        "id": "ml-absolute-beginners",
+        "name": "Machine Learning and AI for Absolute Beginners",
+        "author": "Oliver Theobald",
+        "description": "Ideal starting point for anyone interested in AI and ML.",
+        "level": "Beginner",
+        "url": "https://www.oreilly.com/library/view/machine-learning-and/9781836649245/"
+      },
+      {
+        "id": "mml-book",
+        "name": "Mathematics for Machine Learning",
+        "author": "Deisenroth, Faisal, Ong",
+        "description": "Free PDF — linear algebra, calculus, probability, optimization.",
+        "level": "Beginner-Intermediate",
+        "url": "https://mml-book.github.io"
+      },
+      {
+        "id": "hands-on-ml",
+        "name": "Hands‑On Machine Learning with Scikit‑Learn, Keras & TensorFlow",
+        "author": "Aurélien Géron",
+        "description": "Practical, project‑based approach.",
+        "level": "Intermediate",
+        "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/"
+      },
+      {
+        "id": "deep-learning-book",
+        "name": "Deep Learning",
+        "author": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+        "description": "The definitive deep learning textbook.",
+        "level": "Advanced",
+        "url": "https://www.deeplearningbook.org"
+      },
+      {
+        "id": "agentic-ai",
+        "name": "Agentic AI for Beginners",
+        "author": "Nathan Cole",
+        "description": "Plain‑English guide to AI that thinks, plans, and acts.",
+        "level": "Beginner-Intermediate",
+        "url": "https://www.amazon.in/Agentic-AI-Beginners-Plain-English-Understand-ebook/dp/B0DGZ8J9J3"
+      }
+    ],
+    "free_courses": [
+      {
+        "id": "anthropic-ai-fluency",
+        "name": "Anthropic AI Fluency",
+        "provider": "Anthropic + Coursera",
+        "description": "Five free courses on AI fluency, Human‑AI collaboration, and Generative AI.",
+        "url": "https://www.coursera.org/partners/anthropic"
+      },
+      {
+        "id": "kaggle-genai",
+        "name": "Kaggle + Google 5‑Day Gen AI Course",
+        "provider": "Kaggle, Google",
+        "description": "Covers foundational models, embeddings, AI agents, domain‑specific LLMs, and MLOps.",
+        "url": "https://www.kaggle.com/learn/generative-ai"
+      },
+      {
+        "id": "nvidia-dli",
+        "name": "NVIDIA Deep Learning Institute",
+        "provider": "NVIDIA",
+        "description": "Free AI courses from beginner to expert.",
+        "url": "https://www.nvidia.com/en-us/deep-learning-ai/education/"
+      },
+      {
+        "id": "fast-ai",
+        "name": "fast.ai Practical Deep Learning",
+        "provider": "fast.ai",
+        "description": "Free course teaching deep learning for coders.",
+        "url": "https://course.fast.ai"
+      },
+      {
+        "id": "deeplearning-ai-short",
+        "name": "DeepLearning.AI Short Courses",
+        "provider": "DeepLearning.AI",
+        "description": "Short, practical courses on LLMs, RAG, and more.",
+        "url": "https://www.deeplearning.ai/short-courses/"
+      },
+      {
+        "id": "huggingface-agents",
+        "name": "Hugging Face Agents Course",
+        "provider": "Hugging Face",
+        "description": "Free course on building AI agents.",
+        "url": "https://huggingface.co/learn/agents-course"
+      }
+    ],
+    "github_repos": [
+      {
+        "id": "awesome-ai-learning",
+        "name": "Awesome AI Learning",
+        "description": "No‑hype, curated map of AI learning resources — 2026 Edition.",
+        "url": "https://github.com/h9-tec/Awesome_ai_learning"
+      },
+      {
+        "id": "learnai-roadmap",
+        "name": "LearnAI Roadmap",
+        "description": "Comprehensive roadmap covering math, programming, neural networks, NLP.",
+        "url": "https://github.com/Sid2169/LearnAI"
+      },
+      {
+        "id": "ai-data-science-roadmap",
+        "name": "AI Data Science Roadmap",
+        "description": "Step‑by‑step learning path — data foundations → ML → Deep Learning → GenAI.",
+        "url": "https://github.com/erencice/AI-Data-Science-Roadmap"
+      },
+      {
+        "id": "agentic-ai-roadmap",
+        "name": "Agentic AI Roadmap",
+        "description": "Comprehensive roadmap covering Python, math, ML, deep learning, LLMs, agentic systems.",
+        "url": "https://github.com/romanyn36/agentic-ai-roadmap"
+      },
+      {
+        "id": "coreai",
+        "name": "Core AI",
+        "description": "Curated list of AI reference material without hype.",
+        "url": "https://github.com/blockwesley/coreai"
+      },
+      {
+        "id": "ai-books",
+        "name": "AI Books",
+        "description": "Curated list of AI, ML, and Deep Learning books.",
+        "url": "https://github.com/mahseema/aibooks"
+      }
+    ],
+    "youtube": [
+      {
+        "id": "3blue1brown",
+        "name": "3Blue1Brown",
+        "creator": "Grant Sanderson",
+        "description": "Visual intuition for neural networks, linear algebra, and calculus.",
+        "url": "https://www.3blue1brown.com"
+      },
+      {
+        "id": "statquest",
+        "name": "StatQuest",
+        "creator": "Josh Starmer",
+        "description": "Statistics and classical ML explained clearly.",
+        "url": "https://www.youtube.com/@statquest"
+      },
+      {
+        "id": "mit-deep-learning",
+        "name": "MIT 6.S191 Lectures",
+        "creator": "MIT",
+        "description": "Introduction to Deep Learning lectures — free on YouTube.",
+        "url": "https://www.youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt26ZgjG9NI"
+      },
+      {
+        "id": "stanford-cs229-yt",
+        "name": "Stanford CS229 Lectures",
+        "creator": "Stanford",
+        "description": "Andrew Ng's ML lectures — free on YouTube.",
+        "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU"
+      },
+      {
+        "id": "khan-academy",
+        "name": "Khan Academy",
+        "creator": "Khan Academy",
+        "description": "Linear algebra, statistics, probability, calculus.",
+        "url": "https://www.khanacademy.org"
+      }
+    ]
+  },
+  "note": "Historical collection, not verified. URLs, descriptions, costs and prerequisites may be outdated or incorrect. Use only as a reference and check providers directly."
+}

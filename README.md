@@ -4,6 +4,12 @@ A self-study resource for people exploring artificial intelligence. It brings to
 
 [Learning guide](GU%C4%B0DE.md) · [Resources and sources](SOURCES.md) · [Progress checklist](checklists/learning-ai-checklist.md) · [Resource data](data/learning-ai-resources.json)
 
+## Why I created this
+
+I created this guide for people who, like me, want to learn AI from the beginning and need a place to start. The goal is to make it easier to find learning resources and choose a path that fits their experience.
+
+I used DeepSeek to help research resources for the project. AI-assisted research can contain errors or become outdated, so the guide directs readers to provider pages and explains which sources were reviewed and which remain unverified.
+
 ## Choose a starting point
 
 | Your goal | Where to begin |

@@ -9,17 +9,17 @@
         "university": "Harvard University",
         "description": "One of the most popular free AI courses. Covers search, knowledge, uncertainty, optimization, ML, neural networks, and language through Python projects.",
         "level": "Beginner-Intermediate",
-        "cost": "Free (audit)",
-        "prerequisites": "Basic Python",
-        "url": "https://www.edx.org/course/cs50s-introduction-to-artificial-intelligence-with-python"
+        "cost": "Check provider for current access and pricing",
+        "prerequisites": "CS50x or at least one year of Python experience (provider recommendation)",
+        "url": "https://cs50.harvard.edu/ai/"
       },
       {
         "id": "mit-6-s191",
         "name": "Introduction to Deep Learning (6.S191)",
         "university": "MIT",
-        "description": "Most current deep learning material. Refreshed yearly and open‑sourced. Covers deep learning for language, vision, and more.",
+        "description": "MIT course materials on deep learning.",
         "level": "Intermediate",
-        "cost": "Free",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "Some math and Python",
         "url": "https://introtodeeplearning.com"
       },
@@ -29,7 +29,7 @@
         "university": "Stanford University",
         "description": "Andrew Ng's classic ML course. Covers supervised learning, unsupervised learning, learning theory, and reinforcement learning.",
         "level": "Advanced",
-        "cost": "Free (YouTube)",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "Comfortable with math",
         "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU"
       },
@@ -39,7 +39,7 @@
         "university": "Stanford University",
         "description": "Deep learning course covering neural networks, CNNs, RNNs, and transformers.",
         "level": "Advanced",
-        "cost": "Free",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "CS229 or equivalent",
         "url": "https://cs230.stanford.edu"
       },
@@ -49,7 +49,7 @@
         "university": "UC Berkeley",
         "description": "Introduction to AI covering rational agents, search, and probabilistic reasoning.",
         "level": "Intermediate",
-        "cost": "Free",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "Some programming experience",
         "url": "https://inst.eecs.berkeley.edu/~cs188/"
       }
@@ -61,7 +61,7 @@
         "provider": "University of Helsinki",
         "description": "The cleanest conceptual intro to AI ever made. Used by 1M+ learners.",
         "level": "Beginner",
-        "cost": "Free",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "None",
         "url": "https://www.elementsofai.com"
       },
@@ -71,7 +71,7 @@
         "provider": "Kaggle",
         "description": "Bite‑size, hands‑on micro‑courses: Python, pandas, intro ML. Runs in browser, no setup.",
         "level": "Beginner",
-        "cost": "Free",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "None",
         "url": "https://www.kaggle.com/learn"
       },
@@ -81,7 +81,7 @@
         "provider": "Google",
         "description": "Fast, practical, recently refreshed with modern content.",
         "level": "Beginner-Intermediate",
-        "cost": "Free",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "Basic Python",
         "url": "https://developers.google.com/machine-learning/crash-course"
       },
@@ -91,7 +91,7 @@
         "provider": "Deisenroth, Faisal, Ong",
         "description": "The one math book written specifically for ML learners. Free PDF.",
         "level": "Beginner-Intermediate",
-        "cost": "Free PDF",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "High school math",
         "url": "https://mml-book.github.io"
       },
@@ -101,7 +101,7 @@
         "provider": "Google (Coursera)",
         "description": "Beginner‑friendly course on Coursera.",
         "level": "Beginner",
-        "cost": "Free (audit)",
+        "cost": "Check provider for current access and pricing",
         "prerequisites": "None",
         "url": "https://www.coursera.org/learn/google-ai-essentials"
       }
@@ -312,5 +312,6 @@
         "url": "https://www.khanacademy.org"
       }
     ]
-  }
+  },
+  "note": "Historical resource collection. Entries, URLs, descriptions and access conditions have not all been reverified. Check official provider pages."
 }
